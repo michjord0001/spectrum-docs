@@ -8,7 +8,7 @@ description: Your reliable RPC provider for 200+ blockchain networks.
 
 Spectrum is a global, high-performance RPC provider built to connect dApps, wallets, analytics tools, and services to 200+ blockchain networks through secure, low-latency endpoints.
 
-We deliver more than 1 billion daily requests across mainnet, testnet, and devnet environments, running on enterprise-grade infrastructure with SOC 2 certification in progress, without reliance on centralized cloud providers
+We deliver more than 1 billion daily requests across mainnet, testnet, and devnet environments, running on enterprise-grade infrastructure with SOC 2 compliance, without reliance on centralized cloud providers
 
 Our platform empowers developers, enterprises, and blockchain foundations to build, scale, and maintain applications without the complexity of running and securing their own nodes.
 
