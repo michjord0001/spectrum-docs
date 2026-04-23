@@ -15,6 +15,7 @@
 * [💸 How to Top Up](user-guides/how-to-top-up.md)
 * [📈 How to Upgrade Your Tier](user-guides/how-to-upgrade-your-tier.md)
 * [➕ How to Purchase Additional Credits](user-guides/how-to-purchase-additional-credits.md)
+* [🎟️ How to Claim a Voucher](user-guides/how-to-claim-a-voucher.md)
 * [🛠️ How to Open a Support Ticket](user-guides/how-to-open-a-support-ticket.md)
 * [🖥️ Installing the Spectrum App](user-guides/installing-the-spectrum-app.md)
 * [👥 How to Create a Team](user-guides/how-to-create-a-team.md)
